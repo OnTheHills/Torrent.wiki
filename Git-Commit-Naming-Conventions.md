@@ -5,21 +5,25 @@ chore(dependencies): update npm packages
 refactor(tor): simplify matching algorithm
 test(authentication): add login unit tests
 docs(api): update endpoint documentation
-ci(deployment): update GitHub Actions workflow</span></code></pre><p><strong><span>Important:</span></strong><span> The feature name should be specific enough to identify which part of the project was modified.</span></p><div><hr></div><h2><span><h2 data-pm-slice="1 3 []"><span>2. Allowed Commit Types</span></h2>
-Type | Purpose | Example
--- | -- | --
-feat | Add a new feature or functionality | feat(dashboard): add budget chart
-fix | Fix a bug or incorrect behavior | fix(login): resolve redirect issue
-chore | Maintenance, dependencies, configurations | chore(deps): update packages
-refactor | Restructure code without changing behavior | refactor(api): simplify controllers
-docs | Documentation changes | docs(readme): update installation guide
-test | Add or modify tests | test(auth): add JWT validation tests
-style | Formatting only, no logic changes | style(frontend): format components
-perf | Improve performance | perf(database): optimize TOR queries
-ci | Modify CI/CD pipelines | ci(deploy): fix Docker workflow
-build | Modify build tools or build dependencies | build(vite): update build config
-revert | Revert a previous commit | revert(auth): remove login changes
+ci(deployment): update GitHub Actions workflow</span></code></pre><p><strong><span>Important:</span></strong><span> The feature name should be specific enough to identify which part of the project was modified.</span></p><div><hr></div><h2><span><h2 data-pm-slice="1 3 []"><span>
 
+## 2. Allowed Commit Types
+
+| Type | Purpose | Example |
+|---|---|---|
+| `feat` | Add a new feature or functionality | `feat(dashboard): add budget chart` |
+| `fix` | Fix a bug or incorrect behavior | `fix(login): resolve redirect issue` |
+| `chore` | Maintenance, dependencies, configurations | `chore(deps): update packages` |
+| `refactor` | Restructure code without changing behavior | `refactor(api): simplify controllers` |
+| `docs` | Documentation changes | `docs(readme): update installation guide` |
+| `test` | Add or modify tests | `test(auth): add JWT validation tests` |
+| `style` | Formatting only, no logic changes | `style(frontend): format components` |
+| `perf` | Improve performance | `perf(database): optimize TOR queries` |
+| `ci` | Modify CI/CD pipelines | `ci(deploy): fix Docker workflow` |
+| `build` | Modify build tools or build dependencies | `build(vite): update build config` |
+| `revert` | Revert a previous commit | `revert(auth): remove login changes` |
+
+Avoid meaningless messages such as `update`, `done`, `final`, `test123`, or `fix stuff`.
 
 <p><span>Avoid meaningless messages such as </span><code><span>update</span></code><span>, </span><code><span>done</span></code><span>, </span><code><span>final</span></code><span>, </span><code><span>test123</span></code><span>, or </span><code><span>fix stuff</span></code><span>.</span></p><div><hr></div><h2><span><span>5</span>. Commit Message Body (Optional)</span></h2><p><span>For complicated changes, add a description explaining the reason behind the change.</span></p><h3><span>Format</span></h3><pre><code><span>&lt;type&gt;(&lt;feature-name&gt;): &lt;short message&gt;
 
