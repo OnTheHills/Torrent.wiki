@@ -7,7 +7,7 @@ test(authentication): add login unit tests
 docs(api): update endpoint documentation
 ci(deployment): update GitHub Actions workflow</span></code></pre><p><strong><span>Important:</span></strong><span> The feature name should be specific enough to identify which part of the project was modified.</span></p><div><hr></div><h2><span>2. Allowed Commit Types</span></h2>
 Type | Purpose | Example
--- | -- | --
+-- | -- | -- |
 feat | Add a new feature or functionality | feat(dashboard): add budget chart
 fix | Fix a bug or incorrect behavior | fix(login): resolve redirect issue
 chore | Maintenance, dependencies, configurations | chore(deps): update packages
