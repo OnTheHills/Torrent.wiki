@@ -29,6 +29,5 @@ https://github.com/OnTheHills/Torrent/blob/main/README.md
 
 | Place | Use for |
 | --- | --- |
-| **Wiki** | Product, design (SDD), requirements, architecture notes, onboarding, team conventions |
+| **Wiki** | Product, design (SDD), requirements, architecture notes, API reference, onboarding, team conventions |
 | **Repo README** | Install, run, deploy, troubleshooting |
-| **`x-docs/`** | Working drafts and export sources in the repo |
