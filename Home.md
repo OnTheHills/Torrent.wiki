@@ -6,8 +6,8 @@ TORRENT monitors Thai public-sector software TOR opportunities, matches them to 
 
 | Page | Purpose |
 | --- | --- |
-| [Software Design Document (SDD)](Software-Design-Document) | How the system is designed (architecture, layers, data, APIs) |
 | [Software Requirements Specification](Software-Requirements-Specification) | What we build (requirements, stories, scope, diagrams) |
+| [Software Design Document (SDD)](Software-Design-Document) | How the system is designed (architecture, layers, data, APIs) |
 | [Codebase Guide](Codebase-Guide) | How to read the repository |
 | [API Overview](API-Overview) | Auth, CSRF, and main API resources |
 
