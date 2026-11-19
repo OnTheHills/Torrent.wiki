@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/torrent-logo.png" alt="TORRENT" width="280" />
+</p>
+
 # Software Requirements Specification
 
 **Product:** TORRENT — Software TOR Monitor  
