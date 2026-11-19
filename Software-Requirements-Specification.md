@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/torrent-logo.png" alt="TORRENT" width="280" />
+  <img src="images/torrent-logo.png" alt="TORRENT" width="420" />
 </p>
 
 # Software Requirements Specification
