@@ -639,11 +639,98 @@ These repository notes supplement the November 13 reference. They retain impleme
 
 ### Existing repository diagrams
 
-The images below are retained local implementation artifacts, not claimed to be exact exports of every embedded Google Doc diagram.
+Mermaid versions of the local architecture diagrams (not claimed to be exact exports of every embedded Google Doc figure).
 
-![TORRENT layer diagram](images/torrent-layer-diagram.png)
+#### TORRENT architecture layers
 
-![TORRENT ingestion pipeline](images/torrent-pipeline.png)
+```mermaid
+flowchart TB
+  subgraph L1["L1 · Clients"]
+    C1[Public browser]
+    C2[Vendor workspace]
+    C3[Admin console]
+    C4[LINE Official Account]
+  end
+
+  subgraph L2["L2 · Presentation — frontend/ Next.js"]
+    P1[App Router public / vendor / admin]
+    P2[UI: tor · dashboard · admin]
+    P3[lib / i18n · providers]
+  end
+
+  subgraph L3["L3 · HTTP API — Express"]
+    H1[Routes /api/*]
+    H2[Middleware auth · role]
+    H3[Controllers]
+    H4[Routers: auth · tors · matches · sync · admin · vendor · line · users]
+  end
+
+  subgraph L4["L4 · Domain services"]
+    S1[auth · tor · admin · vendor · ai · line]
+  end
+
+  subgraph L5["L5 · Jobs and schedulers"]
+    J1[Sync daily 00:00 BKK]
+    J2[Match queue Vertex]
+    J3[LINE weekly digest Mon]
+  end
+
+  subgraph L6["L6 · Data access"]
+    D1[Repositories · Mongoose models]
+    DB[(MongoDB<br/>tors · users · matches · jobs · audit)]
+  end
+
+  subgraph EXT["External systems"]
+    E1[e-GP RSS]
+    E2[BMA eGP2]
+    E3[data.go.th / SME-GP]
+    E4[Google Identity]
+    E5[Vertex Gemini]
+    E6[LINE Messaging API]
+  end
+
+  L1 -->|HTTPS| L2
+  L2 -->|/api| L3
+  L3 -->|call| L4
+  L4 -->|queue| L5
+  L4 --> L6
+  L5 --> DB
+  D1 --> DB
+
+  E1 -.-> L2
+  E2 -.-> L3
+  E3 -.-> L3
+  E4 -.-> L3
+  E5 -.-> L4
+  E6 -.-> L4
+  E6 -.-> L5
+```
+
+#### TORRENT product perspective
+
+```mermaid
+flowchart TB
+  UI["Public / Vendor / Admin UI<br/>Next.js App Router"]
+  API["Express API<br/>Node.js"]
+  WORKER["Ingestion worker<br/>cron — not in a page request"]
+  BMA["BMA OCDS JSON<br/>public yearly file"]
+  CGD["CGDCONTRACT REST<br/>opend.data.go.th · API key"]
+  VERTEX["Vertex AI Gemini<br/>classify + match"]
+  MONGO[(MongoDB Atlas)]
+  EMAIL["Email<br/>match alerts"]
+
+  UI --> API
+  API --> WORKER
+  API --> MONGO
+  WORKER --> BMA
+  WORKER --> CGD
+  BMA --> VERTEX
+  CGD --> VERTEX
+  VERTEX -->|write TORs| MONGO
+  VERTEX --> EMAIL
+```
+
+Standalone web app + scheduled worker. Does not replace e-GP. Official listing URLs are outbound only — no HTML scrape.
 
 ### Matching score policy (retained)
 
