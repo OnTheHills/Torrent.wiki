@@ -1,5 +1,3 @@
-# Issue Tracking Board
-
 This page links to the Jira boards used for TORRENT work tracking.
 
 | Board | Project key | Purpose | Link |
