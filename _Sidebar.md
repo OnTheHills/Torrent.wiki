@@ -1,4 +1,8 @@
 **Start here**
+<p align="center">
+  <img src="images/torrent-wiki.png" alt="Torrent wiki" width="180" />
+</p>
+
 * [Home](Home)
 
 **Product definition**

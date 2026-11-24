@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/torrent-wiki.png" alt="Torrent wiki" width="420" />
+</p>
+
 # TORRENT Wiki
 
 TORRENT monitors Thai public-sector software TOR opportunities, matches them to vendor profiles, and supports public, vendor, and admin workflows.
