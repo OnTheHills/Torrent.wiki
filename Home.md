@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/torrent-wiki.png" alt="Torrent wiki" width="750" />
+  <img src="images/torrent-wiki.png" alt="Torrent wiki" width="800" />
 </p>
 
 # TORRENT Wiki
